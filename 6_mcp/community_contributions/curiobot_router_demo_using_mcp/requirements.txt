@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+gradio
+openai
+python-dotenv
+pydantic
+mcp
+agents
